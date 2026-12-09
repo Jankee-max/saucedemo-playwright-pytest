@@ -103,12 +103,12 @@ saucedemo-playwright-pytest/
 - Cada archivo necesita sus propias importaciones.
 - Flujo de Git: `commit` guarda los cambios en local y `push` los sube a GitHub.
 
-## 💬 Preguntas frecuentes de entrevista
+## 💬 frecuentes de entrevista
 
 **¿Cómo encontraste el bug?**
 Automaticé el checkout con `standard_user` y pasó. Luego repetí el mismo flujo con `error_user` y falló al finalizar la compra. Al ser los mismos pasos con distinto usuario, el defecto queda aislado y es reproducible. Lo documenté con pasos, resultado esperado, resultado real, entorno y captura.
 
-**¿Cómo sabes si un fallo es un bug o un error de tu test?**
+**¿Cómo saber si un fallo es un bug o un error de tu test?**
 Leo el mensaje de error: la línea marcada con `>` indica dónde se rompió y la línea con `E` indica por qué. Si es un error de Python (`NameError`, `SyntaxError`, indentación), el problema está en mi código. Si la verificación falla porque la aplicación no responde como debería, y lo reproduzco a mano, es un bug.
 
 **¿Por qué Playwright?**
