@@ -55,6 +55,7 @@ saucedemo-playwright-pytest/
 | TC-05 | Inventario | Ordenar productos por precio (menor a mayor) | Los productos quedan ordenados correctamente | ✅     |
 | TC-06 | Carrito | Agregar un producto | El contador del carrito aumenta en 1 | ✅     |
 | TC-07 | Carrito | Eliminar un producto | El producto desaparece del carrito | ✅        |
+| TC-07 | Carrito | Eliminar un producto | El producto desaparece del carrito | ✅        |
 | TC-08 | Checkout | Compra completa con datos válidos | Muestra confirmación de pedido | ⏳     |
 | TC-09 | Checkout | Checkout sin código postal | Muestra mensaje de campo requerido | ⏳     |
 
@@ -66,7 +67,7 @@ _Por completar a medida que se ejecuten las pruebas (por ejemplo, comportamiento
 
 | ID | Descripción | Severidad | Usuario | Evidencia |
 |---|---|---|---|---|
-| BUG-01 | | | | |
+ [BUG-01](bug-reports/BUG-01-checkout-error-user.md) | El checkout no se completa con error_user | Alta | error_user | Captura en el reporte |
 
 ## ▶️ Cómo ejecutar el proyecto
 
