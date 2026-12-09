@@ -52,8 +52,8 @@ saucedemo-playwright-pytest/
 | TC-02 | Login | Inicio de sesión con `locked_out_user` | Muestra mensaje de usuario bloqueado | ✅     |
 | TC-03 | Login | Contraseña incorrecta | Muestra mensaje de error de credenciales | ✅     |
 | TC-04 | Login | Campos vacíos | Muestra mensaje de campo requerido | ✅     |
-| TC-05 | Inventario | Ordenar productos por precio (menor a mayor) | Los productos quedan ordenados correctamente | ✅        |
-| TC-06 | Carrito | Agregar un producto | El contador del carrito aumenta en 1 | ⏳     |
+| TC-05 | Inventario | Ordenar productos por precio (menor a mayor) | Los productos quedan ordenados correctamente | ✅     |
+| TC-06 | Carrito | Agregar un producto | El contador del carrito aumenta en 1 | ✅     |
 | TC-07 | Carrito | Eliminar un producto | El producto desaparece del carrito | ⏳     |
 | TC-08 | Checkout | Compra completa con datos válidos | Muestra confirmación de pedido | ⏳     |
 | TC-09 | Checkout | Checkout sin código postal | Muestra mensaje de campo requerido | ⏳     |
@@ -103,7 +103,7 @@ Las pruebas se ejecutan automáticamente con GitHub Actions en cada `push` y `pu
 
 ## 📚 Aprendizajes
 
-_Por completar al terminar: qué decisiones tomaste, qué problemas resolviste y qué mejorarías._
+_
 
 ## 👤 Autor
 
