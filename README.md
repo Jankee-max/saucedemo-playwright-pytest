@@ -48,9 +48,9 @@ saucedemo-playwright-pytest/
 
 | ID | Módulo | Caso | Resultado esperado | Estado |
 |---|---|---|---|--------|
-| TC-01 | Login | Inicio de sesión con `standard_user` | Redirige al inventario de productos | ✅       |
+| TC-01 | Login | Inicio de sesión con `standard_user` | Redirige al inventario de productos | ✅     |
 | TC-02 | Login | Inicio de sesión con `locked_out_user` | Muestra mensaje de usuario bloqueado | ✅     |
-| TC-03 | Login | Contraseña incorrecta | Muestra mensaje de error de credenciales | ⏳     |
+| TC-03 | Login | Contraseña incorrecta | Muestra mensaje de error de credenciales | ✅       |
 | TC-04 | Login | Campos vacíos | Muestra mensaje de campo requerido | ⏳     |
 | TC-05 | Inventario | Ordenar productos por precio (menor a mayor) | Los productos quedan ordenados correctamente | ⏳     |
 | TC-06 | Carrito | Agregar un producto | El contador del carrito aumenta en 1 | ⏳     |
