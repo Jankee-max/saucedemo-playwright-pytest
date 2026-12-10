@@ -58,9 +58,9 @@ saucedemo-playwright-pytest/
 
 1. Clonar el repositorio:
    ```bash
-git clone https://github.com/Jankee-max/saucedemo-playwright-pytest.git
+   git clone https://github.com/Jankee-max/saucedemo-playwright-pytest.git
 cd saucedemo-playwright-pytest
-   ```
+   
 2. Crear y activar un entorno virtual:
    ```bash
    python -m venv .venv
